@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://homeschool-struggling-learners.vercel.app/sitemap.xml
